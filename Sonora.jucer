@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="vwYLjZ" name="Sonora" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" pluginFormats="buildAAX,buildAU,buildVST3"
+              companyName="Akella" companyWebsite="https://linktr.ee/akelych"
+              companyEmail="leosaz0617@gmail.com" pluginName="Sonora" pluginDesc="Multiband Spectral Gate"
+              pluginManufacturerCode="Akll" pluginVST3Category="Fx" pluginAAXCategory="8192"
+              pluginVSTCategory="kPlugCategEffect" lv2Uri="https://linktr.ee/akelych"
+              version="1.0">
+  <MAINGROUP id="AvPrhP" name="Sonora">
+    <GROUP id="{2C310C48-C3C4-88A5-969C-D164B2FA2AAA}" name="Source">
+      <FILE id="t60puy" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="mNo7zn" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="Z2nHSE" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="tEatwF" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="Sonora"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Sonora"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../Progs/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../Progs/JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
